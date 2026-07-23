@@ -1,0 +1,18 @@
+style.css
+  h_c962ef7a142dd1 1-38
+script.js
+  h_c962ef7a142dd1 1-41
+index.html
+  h_c962ef7a142dd1 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "cf441b41fdd76c85611a1b5ed9a6aa7bf3963654",
+  "prompts": {},
+  "humans": {
+    "h_c962ef7a142dd1": {
+      "author": "Nikita Medhi <nikita.medhi@hcl-software.com>"
+    }
+  }
+}
